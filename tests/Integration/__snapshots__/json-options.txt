@@ -19,7 +19,7 @@ Custom serializer: <script type="application/json">{"tag":"\u003Cscript\u003Eale
 Custom serializer - no html escaping, pretty: <script type="application/json">{
     "tag": "<script>alert(\"xss\")<\/script>"
 }</script>
-Native serializer: <script type="application/json">{"tag":"<script>alert(\"xss\")<\/script>"}</script>
+Native serializer: <script type="application/json">{"tag":"\u003Cscript\u003Ealert(\"xss\")\u003C/script\u003E"}</script>
 
 No HTML-safe: <!-- -->{"tag":"&lt;script&gt;alert(\"xss\")&lt;/script&gt;"}
 
